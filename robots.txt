@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://westchenwindmaaf.github.io/pc-ayxsport-com-2/sitemap.xml
